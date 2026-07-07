@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MySite - CSS Practice Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f8fa;
+            color: #333;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #3b4e61;
+            color: white;
+            padding: 15px 40px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        #home {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, yellow, #7a28cb);
+            color: white;
+            text-align: center;
+        }
+
+        #home h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        #home p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        .btn-explore {
+            padding: 10px 25px;
+            background-color: white;
+            color: #555;
+            border: none;
+            border-radius: 20px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .btn-explore:hover {
+            background-color: #f0f0f0;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        .intro-text {
+            text-align: center;
+            padding: 30px 20px 0;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .services-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .service-card {
+            background: white;
+            padding: 25px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            width: 250px;
+            text-align: left;
+            transition: all 0.4s ease;
+        }
+
+        .service-card:hover{
+            transform: scale(1.2);
+        }
+
+        .service-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .service-card p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .gallery-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .gallery-box {
+            width: 150px;
+            height: 120px;
+            background-color: #00b4d8;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            overflow: hidden;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .gallery-box2{
+
+             width: 150px;
+            height: 120px;
+            background-color: #00b4d8;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            overflow: hidden;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+
+        }
+
+        .gallery-box:hover, .gallery-box.active {
+            transform: rotate(-20deg) scale(1.5);
+            background-color: #8a2be2;
+        }
+
+        .gallery-box2:hover{
+            transform: rotate(20deg) scale(1.5);
+            background-color: #8a2be2;
+
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 500px;
+            margin: 0 auto;
+            gap: 15px;
+        }
+
+        .contact-form input, 
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            background-color: #fafbfc;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 12px;
+            background-color: #00b4d8;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .btn-submit:hover {
+            background-color: #0096b4;
+        }
+
+        footer {
+            background-color: #2b3945;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MySite</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h1>Welcome Students</h1>
+        <p>Learning CSS Flexbox, Transform, Transition and More</p>
+        <button class="btn-explore">Explore</button>
+    </section>
+
+    <div class="intro-text" id="about">
+        <p>This webpage demonstrates Flexbox, Hover Effects, Transform, Transition, Box Shadow, Border Radius, Forms and Responsive Layout.</p>
+    </div>
+
+    <section id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <h3>Web Design</h3>
+                <p>Create beautiful websites.</p>
+            </div>
+            <div class="service-card">
+                <h3>Development</h3>
+                <p>Build dynamic applications.</p>
+            </div>
+            <div class="service-card">
+                <h3>Marketing</h3>
+                <p>Grow your business online.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery-container">
+            <div class="gallery-box"><img src="https://img.magnific.com/free-photo/beautiful-shot-small-village-surrounded-by-lake-snowy-hills_181624-37802.jpg?semt=ais_hybrid&w=740&q=80" alt="photo" height="120px" width="150px"></div>
+            <div class="gallery-box2"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSleFqfODyvNBmBjo_wQqlYuPMT2YeY8s25GQ&s" alt=""></div>
+            <div class="gallery-box"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgSjm0ZYMgN6Xn8wpgXwYtc_8SUcyeUac2uA&s" alt=""></div>
+            <div class="gallery-box2"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXMEiWezXJutRhLT3-oeIjmMW4hYe6bHTFCA&s" alt=""></div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Enter Name" required>
+            <input type="email" placeholder="Enter Email" required>
+            <textarea placeholder="Enter Message" required></textarea>
+            <button type="submit" class="btn-submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2026 My Portfolio Website
+    </footer>
+
+</body>
+</html>
